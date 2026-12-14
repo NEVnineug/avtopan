@@ -1,0 +1,12 @@
+{
+  "name": "avtopan-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Новий сайт СТО Автопан (Bosch Car Service) — статичний генератор без залежностей",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "npx --yes serve dist -l 4173"
+  },
+  "engines": { "node": ">=18" }
+}
